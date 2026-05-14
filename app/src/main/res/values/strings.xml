@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Grama-Waste Tracker</string>
+    <string name="welcome_msg">Welcome to Grama-Waste\nಗ್ರಾಮ ಮಲಿನ ಮುಕ್ತವನ್ನಾಗಿಸೋಣ</string>
+    <string name="tractor_arriving">Kachara Gaadi is arriving in %d mins</string>
+    <string name="report_blackspot">Report Blackspot\nಕಸದ ಪ್ರದೇಶ ವರದಿ ಮಾಡಿ</string>
+    <string name="waste_guide">Waste Guide\nಕಸ ವಿಂಗಡಣೆ ಮಾಹಿತಿ</string>
+    <string name="admin_map">Admin Monitoring\nನಿರ್ವಾಹಕರ ನಕ್ಷೆ</string>
+    
+    <!-- Waste Labels -->
+    <string name="wet_waste">Wet Waste (ಒದ್ದೆ ಕಸ)</string>
+    <string name="dry_waste">Dry Waste (ಒಣ ಕಸ)</string>
+    
+    <!-- Report Screen -->
+    <string name="upload_photo">Upload Photo (ಚಿತ್ರ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ)</string>
+    <string name="enter_location">Location Details (ಸ್ಥಳದ ವಿವರಗಳು)</string>
+    <string name="submit">Submit (ಸಲ್ಲಿಸಿ)</string>
+    <string name="success_report">Report submitted successfully!</string>
+</resources>
